@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="閱讀共有土地、持分、共有物分割、買賣、優先購買權、繼承及稅務等主題的基礎資訊與注意事項。">
+  <meta name="theme-color" content="#123C3A">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="土地共有人">
+  <meta property="og:title" content="共有土地知識庫｜土地共有人">
+  <meta property="og:description" content="閱讀共有土地、持分、共有物分割、買賣、優先購買權、繼承及稅務等主題的基礎資訊與注意事項。">
+  <title>共有土地知識庫｜土地共有人</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/reading-progress.js" defer></script>
+  <script src="js/land-flow.js" defer></script>
+  <script src="js/share-calculator.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="土地共有人首頁"><span class="brand-mark" aria-hidden="true">土</span><span class="brand-name">土地共有人</span></a>
+      <nav class="site-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html">首頁</a>
+        <a class="nav-link is-current" href="knowledge.html" aria-current="page">知識庫</a>
+        <a class="nav-link" href="qa.html">常見問題</a>
+        <a class="nav-link" href="services.html">專業服務</a>
+        <a class="nav-link" href="cases.html">土地資訊與案例</a>
+        <a class="nav-link" href="contact.html">聯絡我們</a>
+      </nav>
+      <a class="button button-small header-cta" href="contact.html">預約諮詢</a>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">KNOWLEDGE LIBRARY</p>
+        <h1>共有土地知識庫</h1>
+        <p class="page-lead">從共有關係與持分開始，逐步認識買賣、分割、繼承與稅務等常見議題。先理解基本概念，再依個案資料確認下一步。</p>
+      </div>
+    </section>
+    <section class="content-section">
+      <div class="container">
+        <nav class="topic-nav" aria-label="知識主題">
+          <a class="topic-link" href="#shared">共有土地</a>
+          <a class="topic-link" href="#shares">持分</a>
+          <a class="topic-link" href="#partition">共有物分割</a>
+          <a class="topic-link" href="#sale">買賣</a>
+          <a class="topic-link" href="#preemption">優先購買權</a>
+          <a class="topic-link" href="#inheritance">繼承</a>
+          <a class="topic-link" href="#tax">稅務</a>
+        </nav>
+        <div class="notice">
+          <p><strong>閱讀提醒</strong></p>
+          <p>以下為一般資訊整理，不構成個案法律或稅務意見。法規、行政作業及稅務適用可能隨時間或個案條件不同；正式刊載前應由相關專業人員核實並標示資料來源與更新日期。</p>
+        </div>
+        <section class="land-flow" data-land-flow aria-labelledby="land-flow-heading">
+          <div class="land-flow-intro">
+            <p class="article-meta">INTERACTIVE FLOW</p>
+            <h2 id="land-flow-heading">共有土地處理流程</h2>
+            <p>依序整理常見的確認事項。點選步驟查看說明；實際處理順序與可行方式須依個案資料確認。</p>
+          </div>
+          <ol class="land-flow-steps" aria-label="共有土地流程步驟">
+            <li class="land-flow-step">
+              <button class="land-flow-button" type="button" data-flow-step="shares" aria-controls="land-flow-detail" aria-pressed="true">
+                <span class="land-flow-number" aria-hidden="true">01</span>
+                <span class="land-flow-label">確認持分</span>
+              </button>
+              <span class="land-flow-connector" aria-hidden="true"></span>
+            </li>
+            <li class="land-flow-step">
+              <button class="land-flow-button" type="button" data-flow-step="coowners" aria-controls="land-flow-detail" aria-pressed="false">
+                <span class="land-flow-number" aria-hidden="true">02</span>
+                <span class="land-flow-label">了解共有人</span>
+              </button>
+              <span class="land-flow-connector" aria-hidden="true"></span>
+            </li>
+            <li class="land-flow-step">
+              <button class="land-flow-button" type="button" data-flow-step="agreement" aria-controls="land-flow-detail" aria-pressed="false">
+                <span class="land-flow-number" aria-hidden="true">03</span>
+                <span class="land-flow-label">協議分割</span>
+              </button>
+              <span class="land-flow-connector" aria-hidden="true"></span>
+            </li>
+            <li class="land-flow-step">
+              <button class="land-flow-button" type="button" data-flow-step="judicial" aria-controls="land-flow-detail" aria-pressed="false">
+                <span class="land-flow-number" aria-hidden="true">04</span>
+                <span class="land-flow-label">裁判分割</span>
+              </button>
+              <span class="land-flow-connector" aria-hidden="true"></span>
+            </li>
+            <li class="land-flow-step">
+              <button class="land-flow-button" type="button" data-flow-step="aftercare" aria-controls="land-flow-detail" aria-pressed="false">
+                <span class="land-flow-number" aria-hidden="true">05</span>
+                <span class="land-flow-label">後續買賣與稅務</span>
+              </button>
+            </li>
+          </ol>
+          <section class="land-flow-detail" id="land-flow-detail" role="region" aria-labelledby="land-flow-detail-title" aria-live="polite" aria-atomic="true">
+            <p class="land-flow-current" id="land-flow-current">目前選取：確認持分</p>
+            <h3 id="land-flow-detail-title">確認持分</h3>
+            <p id="land-flow-detail-text">對照可取得的土地登記資料，整理土地標示、共有人名義與各自記載的持分比例。若資料有缺漏、異動或疑義，應向地政機關或合適的專業人士查證；持分比例本身不代表可單獨使用某個固定地面區域。</p>
+          </section>
+          <p class="land-flow-disclaimer">流程僅供一般議題整理，並非所有個案的必經順序或法律意見；實際可行方式與稅務影響需依土地文件、個案事實與適用時點核實。</p>
+        </section>
+        <div class="article-grid">
+          <article class="article-card" id="shared">
+            <p class="article-meta">基礎概念</p>
+            <h2>共有土地是什麼？</h2>
+            <p>共有土地是由多人共同持有權利的土地。釐清共有關係時，可先確認登記資料、權利來源、共有人資訊，以及是否存在使用或管理約定。</p>
+            <h3>可以先整理</h3>
+            <p>土地標示資料、目前可取得的登記資訊、共有人關係與已知的使用情形。文件內容與現況如有差異，需再進一步確認。</p>
+          </article>
+          <article class="article-card" id="shares">
+            <p class="article-meta">權利範圍</p>
+            <h2>認識土地持分</h2>
+            <p>持分用來表示共有人對共有土地的權利比例，不宜直接視為土地上某一固定位置或可單獨使用的範圍。</p>
+            <h3>確認重點</h3>
+            <p>查看登記資料所載比例，並了解共有人間是否另有協議或實際使用安排；具體權利與使用問題應依資料及個案判斷。</p>
+          </article>
+          <article class="article-card" id="partition">
+            <p class="article-meta">共有關係處理</p>
+            <h2>共有物分割</h2>
+            <p>討論分割前，通常需要先了解土地條件、共有人狀況、各方需求及目前資料。不同情況可能涉及不同協商或程序，不能只憑單一條件判斷結果。</p>
+            <h3>先釐清</h3>
+            <p>共有人是否已有共識、土地現況與限制、希望達成的安排，以及是否需要專業人士協助確認適用程序。</p>
+          </article>
+          <article class="article-card" id="sale">
+            <p class="article-meta">交易資訊</p>
+            <h2>共有土地與持分買賣</h2>
+            <p>交易前宜確認標的權利資料、交易範圍、共有人情況、可能的通知或協議事項，以及交易成本與稅務影響。</p>
+            <h3>避免只看比例</h3>
+            <p>持分交易的實際可行性與風險，可能受土地現況、權利資料、共有人安排及交易條件影響，應逐項確認。</p>
+          </article>
+          <article class="article-card" id="preemption">
+            <p class="article-meta">交易注意事項</p>
+            <h2>優先購買權相關議題</h2>
+            <p>優先購買權是否適用、權利人範圍、通知方式與期間等，需依交易類型、土地與共有人狀況及當時有效規範確認。</p>
+            <h3>處理前核實</h3>
+            <p>不要僅依一般文章推定個案權利或期限；應核對現行法規、實際交易條件及相關文件。</p>
+          </article>
+          <article class="article-card" id="inheritance">
+            <p class="article-meta">家族與權利承接</p>
+            <h2>繼承後的共有土地</h2>
+            <p>繼承可能使共有人或權利資料發生變動。處理前可先整理繼承關係、土地資料、已完成的登記或程序，以及家族成員的需求。</p>
+            <h3>逐步整理</h3>
+            <p>涉及繼承登記、分配、協議或後續處分時，應以完整文件及個案情況確認辦理方式與時程。</p>
+          </article>
+          <article class="article-card" id="tax">
+            <p class="article-meta">稅務概念</p>
+            <h2>土地相關稅務</h2>
+            <p>稅務影響可能因取得與移轉方式、持有情形、土地資料及適用時點而異，不能以單一通用答案推算所有案件。</p>
+            <h3>確認時點與資料</h3>
+            <p>正式估算前應備妥相關交易與權利資料，並向合適的稅務專業人員或主管機關確認當時適用規定。</p>
+          </article>
+        </div>
+        <section class="interactive-tool" aria-labelledby="share-calculator-title">
+          <div class="tool-intro">
+            <p class="article-meta">SHARE CALCULATOR</p>
+            <h2 id="share-calculator-title">土地持分比例計算器</h2>
+            <p>輸入持分分子與分母，計算該分數表示的數值百分比。</p>
+          </div>
+          <form class="tool-form" id="share-calculator" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="share-numerator">持分分子</label>
+                <input id="share-numerator" name="numerator" type="number" min="1" step="1" inputmode="numeric" required aria-describedby="share-numerator-error">
+                <p class="tool-field-error" id="share-numerator-error" hidden></p>
+              </div>
+              <div class="form-field">
+                <label for="share-denominator">持分分母</label>
+                <input id="share-denominator" name="denominator" type="number" min="1" step="1" inputmode="numeric" required aria-describedby="share-denominator-error">
+                <p class="tool-field-error" id="share-denominator-error" hidden></p>
+              </div>
+            </div>
+            <div class="button-row">
+              <button class="button" type="submit">計算比例</button>
+              <button class="button button-secondary" type="reset">清除</button>
+            </div>
+          </form>
+          <div class="tool-result" id="share-calculator-result" role="status" aria-live="polite" aria-atomic="true" hidden>
+            <h3>計算結果</h3>
+            <p id="share-calculator-value"></p>
+          </div>
+          <p class="tool-disclaimer">此工具僅計算輸入分數的數學百分比，不代表法律上的權利範圍或土地上的特定位置。</p>
+        </section>
+      </div>
+    </section>
+    <section class="content-section section-tinted">
+      <div class="container content-narrow">
+        <p class="eyebrow">NEXT STEP</p>
+        <h2>想依自己的情況進一步釐清？</h2>
+        <p>先整理土地基本資料與想確認的問題，再透過聯絡頁了解可行的諮詢方式。</p>
+        <div class="button-row">
+          <a class="button" href="contact.html">前往聯絡我們</a>
+          <a class="button button-secondary" href="qa.html">瀏覽常見問題</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">土</span><span class="brand-name">土地共有人</span></a><p>共有土地知識與服務資訊，<br>陪您從釐清現況開始。</p></div>
+      <div class="footer-links"><h2>網站導覽</h2><a href="index.html">首頁</a><a href="knowledge.html">知識庫</a><a href="qa.html">常見問題</a><a href="services.html">專業服務</a><a href="cases.html">土地資訊與案例</a><a href="contact.html">聯絡我們</a></div>
+      <div class="footer-contact"><h2>聯絡資訊</h2><p>電話、電子郵件與服務時間：待確認</p><a class="footer-cta" href="contact.html">預約諮詢 <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="container footer-bottom"><p>網站內容為一般資訊整理，實際處理方式須依個案資料及適用時點確認。</p><p>© 土地共有人｜品牌及權利人資料待確認</p></div>
+  </footer>
+</body>
+</html>

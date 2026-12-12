@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="聯絡土地共有人，了解共有土地持分、買賣、分割、繼承等議題的諮詢方式。聯絡資訊與表單服務尚待確認。">
+  <meta name="theme-color" content="#123C3A">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:site_name" content="土地共有人">
+  <meta property="og:title" content="聯絡我們｜土地共有人">
+  <meta property="og:description" content="了解共有土地持分、買賣、分割與繼承等議題的諮詢方式。聯絡資訊與表單服務尚待確認。">
+  <title>聯絡我們｜土地共有人</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/contact.js" defer></script>
+  <script src="js/reading-progress.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="土地共有人首頁"><span class="brand-mark" aria-hidden="true">土</span><span class="brand-name">土地共有人</span></a>
+      <nav class="site-nav" aria-label="主要導覽">
+        <a class="nav-link" href="index.html">首頁</a>
+        <a class="nav-link" href="knowledge.html">知識庫</a>
+        <a class="nav-link" href="qa.html">常見問題</a>
+        <a class="nav-link" href="services.html">專業服務</a>
+        <a class="nav-link" href="cases.html">土地資訊與案例</a>
+        <a class="nav-link is-current" href="contact.html" aria-current="page">聯絡我們</a>
+      </nav>
+      <a class="button button-small header-cta" href="contact.html">預約諮詢</a>
+    </div>
+  </header>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <p class="eyebrow">CONTACT</p>
+        <h1>聯絡我們</h1>
+        <p class="page-lead">請先簡要整理您想了解的共有土地問題。聯絡管道、表單接收方式與回覆時程尚待確認，正式啟用前不會透過本頁傳送或處理表單資料。</p>
+      </div>
+    </section>
+    <section class="content-section">
+      <div class="container contact-layout">
+        <aside class="contact-info-card" aria-labelledby="contact-info-title">
+          <p class="eyebrow">CONTACT DETAILS</p>
+          <h2 id="contact-info-title">聯絡資訊</h2>
+          <p>品牌正式聯絡資料確認後，將更新於此頁及全站頁尾。</p>
+          <div class="contact-detail"><strong>電話</strong><span>待確認</span></div>
+          <div class="contact-detail"><strong>電子郵件</strong><span>待確認</span></div>
+          <div class="contact-detail"><strong>服務地址／區域</strong><span>待確認</span></div>
+          <div class="contact-detail"><strong>服務時間與回覆時程</strong><span>待確認</span></div>
+          <div class="notice">
+            <p><strong>預約前可先整理</strong></p>
+            <p>土地基本資料、持分概況、共有人情形及主要問題。尚未確認安全聯絡管道前，請勿傳送身分證件或完整權利文件。</p>
+          </div>
+        </aside>
+        <form class="contact-form" id="inquiry-form" novalidate>
+          <p class="eyebrow">INQUIRY</p>
+          <h2>土地需求諮詢</h2>
+          <p class="form-note">此表單僅執行前端欄位驗證，尚未連接資料接收服務；即使驗證通過，資料也不會傳送或儲存。</p>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="visitor-name">姓名</label>
+              <input id="visitor-name" name="name" type="text" autocomplete="name" placeholder="請輸入姓名" aria-describedby="visitor-name-error" required>
+              <p class="form-error" id="visitor-name-error" hidden></p>
+            </div>
+            <div class="form-field">
+              <label for="visitor-phone">電話</label>
+              <input id="visitor-phone" name="phone" type="tel" autocomplete="tel" placeholder="例如：0912-345-678 或 +886 912 345 678" aria-describedby="visitor-phone-error" required>
+              <p class="form-error" id="visitor-phone-error" hidden></p>
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="visitor-email">Email</label>
+              <input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="例如：name@example.com" aria-describedby="visitor-email-error" required>
+              <p class="form-error" id="visitor-email-error" hidden></p>
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="inquiry-category">需求類別</label>
+              <select id="inquiry-category" name="category">
+                <option value="">請選擇需求類別</option>
+                <option value="ownership">共有土地／持分</option>
+                <option value="sale">買賣／交易</option>
+                <option value="partition">共有物分割</option>
+                <option value="inheritance">繼承</option>
+                <option value="tax">稅務相關問題</option>
+                <option value="other">其他</option>
+              </select>
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="inquiry-message">諮詢內容</label>
+              <textarea id="inquiry-message" name="message" placeholder="請簡要描述想了解的問題；請勿填寫身分證字號或其他敏感資料。" aria-describedby="inquiry-message-error" required></textarea>
+              <p class="form-error" id="inquiry-message-error" hidden></p>
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="contact-time">方便聯絡時段（選填）</label>
+              <input id="contact-time" name="contact-time" type="text" placeholder="例如：平日下午">
+            </div>
+          </div>
+          <div class="privacy-box">
+            <p><strong>個資告知（草案，待確認）</strong></p>
+            <p>正式啟用前，須補充資料蒐集者、蒐集目的、資料類別、利用期間／地區／對象／方式及當事人權利等必要告知事項。此表單目前未連接傳送服務，資料不會送出。</p>
+          </div>
+          <div class="form-field consent-field">
+            <label class="checkbox-label" for="privacy-consent">
+              <input id="privacy-consent" name="privacy-consent" type="checkbox" aria-describedby="privacy-consent-help privacy-consent-error" required>
+              <span>我已閱讀上方個資告知草案，並同意僅在此瀏覽器進行欄位驗證。</span>
+            </label>
+            <p class="form-help" id="privacy-consent-help">此勾選不代表同意網站蒐集或處理個人資料；目前資料不會傳送或儲存。</p>
+            <p class="form-error" id="privacy-consent-error" hidden></p>
+          </div>
+          <p class="validation-status" id="contact-form-status" role="status" aria-live="polite" aria-atomic="true" hidden></p>
+          <button class="button" id="contact-submit" type="submit" disabled>檢查欄位</button>
+        </form>
+      </div>
+    </section>
+    <section class="content-section section-tinted">
+      <div class="container content-narrow">
+        <h2>想先自行了解？</h2>
+        <p>可先閱讀共有土地知識與常見問題；一般資訊不取代依個案資料所作的專業確認。</p>
+        <div class="button-row"><a class="button" href="knowledge.html">前往知識庫</a><a class="button button-secondary" href="qa.html">瀏覽常見問題</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true">土</span><span class="brand-name">土地共有人</span></a><p>共有土地知識與服務資訊，<br>陪您從釐清現況開始。</p></div>
+      <div class="footer-links"><h2>網站導覽</h2><a href="index.html">首頁</a><a href="knowledge.html">知識庫</a><a href="qa.html">常見問題</a><a href="services.html">專業服務</a><a href="cases.html">土地資訊與案例</a><a href="contact.html">聯絡我們</a></div>
+      <div class="footer-contact"><h2>聯絡資訊</h2><p>電話、電子郵件與服務時間：待確認</p><a class="footer-cta" href="contact.html">預約諮詢 <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="container footer-bottom"><p>網站內容為一般資訊整理，實際處理方式須依個案資料及適用時點確認。</p><p>© 土地共有人｜品牌及權利人資料待確認</p></div>
+  </footer>
+</body>
+</html>
